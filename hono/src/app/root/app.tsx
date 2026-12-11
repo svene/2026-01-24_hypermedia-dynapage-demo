@@ -1,5 +1,5 @@
 import {Context, Hono} from "hono";
-import { serveStatic } from 'hono/bun';
+import { serveStatic } from '@hono/bun';
 import {infoRoutes} from "../parts/p09info/info-routing";
 import {evtPersonRoutes} from "../parts/p02evtpage/evt-person-page-routing";
 import {oobPersonRoutes} from "../parts/p01oobpage/oob-person-page-routing";
